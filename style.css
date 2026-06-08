@@ -1,0 +1,401 @@
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Segoe UI', sans-serif;
+    background:linear-gradient(135deg,#050a18,#0b1228,#111827);
+    color:white;
+    line-height:1.7;
+}
+
+/* CJ LOGO */
+.hero-header{
+    display:flex;
+    flex-direction:column;
+    align-items:flex-start;
+    gap:10px;
+}
+
+.hero-logo{
+    width:120px;
+    height:auto;
+    margin-bottom:10px;
+    filter:drop-shadow(0 0 20px rgba(0,212,255,.8));
+    transition:.3s;
+}
+
+.hero-logo:hover{
+    transform:scale(1.05);
+}
+
+/* NAVIGATION */
+body > header{
+    position:sticky;
+    top:0;
+    z-index:1000;
+    background:rgba(5,10,24,.9);
+    backdrop-filter:blur(10px);
+    padding:1rem 0;
+}
+
+nav{
+    display:flex;
+    justify-content:flex-end;
+    align-items:center;
+    padding-right:50px;
+}
+
+nav ul{
+    display:flex;
+    justify-content:center;
+    gap:2rem;
+    list-style:none;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#00d4ff;
+}
+
+/* HERO */
+.hero{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:3rem;
+    min-height:90vh;
+    padding:4rem 10%;
+}
+
+.hero-content{
+    flex:1;
+}
+
+.hero h1{
+    font-size:4rem;
+    margin-bottom:1rem;
+}
+
+.tagline{
+    color:#00d4ff;
+    font-weight:bold;
+}
+
+.hero h2{
+    margin-top:1.5rem;
+    margin-bottom:.8rem;
+    color:#00d4ff;
+}
+
+.profile-frame{
+    flex:1;
+    display:flex;
+    justify-content:center;
+}
+
+.profile-frame img{
+    width:350px;
+    height:450px;
+    object-fit:cover;
+    border-radius:20px;
+    border:4px solid white;
+    box-shadow:
+        0 0 25px rgba(0,212,255,.4),
+        15px 15px 0 #00d4ff;
+}
+
+/* BUTTONS */
+.hero-buttons{
+    margin-top:2rem;
+    display:flex;
+    align-items:center;
+    justify-content:flex-start;
+    gap:12px;
+    flex-wrap:wrap;
+}
+
+.btn,
+.btn-outline{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    padding:12px 24px;
+    text-decoration:none;
+    border-radius:8px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.btn{
+    background:#00d4ff;
+    color:#050a18;
+}
+
+.btn-outline{
+    border:2px solid #00d4ff;
+    color:#00d4ff;
+}
+
+.btn:hover,
+.btn-outline:hover{
+    transform:translateY(-3px);
+}
+
+/* HOBBIES TAGS */
+.hobbies{
+    display:flex;
+    gap:1rem;
+    flex-wrap:wrap;
+    margin-top:2rem;
+}
+
+.hobbies p{
+    background:rgba(255,255,255,.08);
+    padding:8px 14px;
+    border-radius:20px;
+}
+
+/* HEADINGS */
+#skills h2,
+#education h2,
+#projects h2,
+#contact h2,
+#hobbies h2{
+    text-align:center;
+    margin-bottom:2rem;
+    font-size:2.5rem;
+}
+
+/* SECTIONS */
+section{
+    padding:4rem 10%;
+}
+
+/* SKILLS */
+#skills article{
+    background:rgba(255,255,255,.05);
+    border-radius:15px;
+    padding:2rem;
+    margin-bottom:1.5rem;
+    backdrop-filter:blur(10px);
+    transition:.3s;
+}
+
+#skills article:hover{
+    transform:translateY(-8px);
+}
+
+#skills h3{
+    color:#00d4ff;
+    margin-bottom:1rem;
+}
+
+#skills ul{
+    padding-left:20px;
+}
+
+/* EDUCATION */
+#education article{
+    background:rgba(255,255,255,.05);
+    border-left:4px solid #00d4ff;
+    padding:2rem;
+    margin-bottom:1.5rem;
+    border-radius:15px;
+    transition:.3s;
+}
+
+#education article:hover{
+    transform:translateY(-8px);
+}
+
+/* =========================
+   FIXED GALLERY (IMPORTANT)
+========================= */
+.square-grid{
+    max-width:600px;
+    margin:2rem auto;
+    display:grid;
+    grid-template-columns:repeat(2, 1fr);
+    gap:15px;
+    padding:10px;
+}
+
+.square-grid img{
+    width:100%;
+    height:180px;        /* FIX: hindi na sobrang laki */
+    object-fit:cover;
+    display:block;
+    border-radius:12px;
+    border:3px solid rgba(255,255,255,.15);
+    box-shadow:0 5px 15px rgba(0,0,0,.3);
+    transition:all .3s ease;
+}
+
+.square-grid img:hover{
+    transform:scale(1.03);
+    box-shadow:0 10px 20px rgba(0,212,255,.4);
+}
+
+/* CONTACT */
+#contact address{
+    text-align:center;
+    margin-bottom:2rem;
+    font-style:normal;
+}
+
+#contact form{
+    max-width:500px;
+    margin:auto;
+    display:flex;
+    flex-direction:column;
+    gap:1rem;
+}
+
+#contact input{
+    padding:1rem;
+    background:transparent;
+    color:white;
+    border:2px solid white;
+    border-radius:8px;
+}
+
+#contact button{
+    padding:1rem;
+    border:none;
+    border-radius:8px;
+    background:white;
+    color:#050a18;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+}
+
+#contact button:hover{
+    background:#00d4ff;
+}
+
+/* SOCIALS */
+.socials{
+    text-align:center;
+    margin-top:2rem;
+}
+
+.socials a{
+    color:#00d4ff;
+    text-decoration:none;
+    margin:0 15px;
+}
+
+.socials a:hover{
+    text-decoration:underline;
+}
+
+/* HR */
+hr{
+    border:0;
+    height:1px;
+    background:linear-gradient(to right,transparent,white,transparent);
+    margin:4rem 0;
+}
+
+/* FOOTER */
+body > footer{
+    text-align:center;
+    padding:2rem;
+    opacity:.7;
+}
+
+/* HOBBIES CARDS */
+#hobbies{
+    text-align:center;
+}
+
+.hobby-card{
+    display:flex;
+    align-items:center;
+    gap:20px;
+    max-width:700px;
+    margin:20px auto;
+    padding:15px;
+    background:rgba(255,255,255,0.05);
+    border-radius:15px;
+    backdrop-filter:blur(10px);
+    transition:.3s ease;
+}
+
+.hobby-card:hover{
+    transform:translateY(-5px);
+}
+
+.hobby-image img{
+    width:120px;
+    height:120px;
+    object-fit:cover;
+    border-radius:12px;
+    border:2px solid #00d4ff;
+}
+
+.hobby-text{
+    text-align:left;
+}
+
+.hobby-text h3{
+    margin-bottom:5px;
+    color:#00d4ff;
+}
+
+.hobby-text p{
+    font-size:14px;
+    opacity:.9;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+
+    .hero{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .hero h1{
+        font-size:2.5rem;
+    }
+
+    .profile-frame img{
+        width:280px;
+        height:350px;
+    }
+
+    nav ul{
+        flex-wrap:wrap;
+        gap:1rem;
+    }
+
+    .square-grid{
+        grid-template-columns:1fr;
+        max-width:250px;
+    }
+
+    .hobby-card{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .hobby-text{
+        text-align:center;
+    }
+}
